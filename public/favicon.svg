@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#080808"/>
+  
+  <!-- Perfume bottle silhouette with gold accent -->
+  <g transform="translate(8, 4)">
+    <!-- Bottle cap -->
+    <rect x="6" y="0" width="4" height="2" fill="#C8A97E" rx="0.5"/>
+    <!-- Bottle neck -->
+    <rect x="5" y="2" width="6" height="3" fill="#C8A97E" opacity="0.8"/>
+    <!-- Bottle body -->
+    <path d="M 4 5 Q 3 7 3 10 L 3 20 Q 3 22 5 22 L 11 22 Q 13 22 13 20 L 13 10 Q 13 7 12 5 Z" fill="#C8A97E" opacity="0.6"/>
+    <!-- Highlight/shine -->
+    <ellipse cx="5.5" cy="12" rx="1.5" ry="4" fill="#D7A564" opacity="0.4"/>
+  </g>
+</svg>

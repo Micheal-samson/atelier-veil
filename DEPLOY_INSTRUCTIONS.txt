@@ -1,0 +1,253 @@
+================================================================================
+                  QUICK DEPLOYMENT GUIDE - GitHub + Netlify
+================================================================================
+
+⏱️  TOTAL TIME: 10-15 minutes
+📋 STEPS: 6 commands + 5 clicks
+
+================================================================================
+                         BEFORE YOU START
+================================================================================
+
+Make sure you have:
+  ✓ GitHub account (github.com)
+  ✓ Netlify account (netlify.com)
+  ✓ Git installed on your computer
+  ✓ Your project folder ready
+
+Check git is installed:
+  Open Command Prompt/PowerShell and type:
+  git --version
+
+Should show: git version 2.x.x (or similar)
+If error: Download from https://git-scm.com/download/win
+
+================================================================================
+                    6-STEP DEPLOYMENT CHECKLIST
+================================================================================
+
+STEP 1: Open Command Prompt
+────────────────────────────
+- Press Windows + R
+- Type: cmd
+- Press Enter
+
+STEP 2: Navigate to Project
+────────────────────────────
+$ cd "c:\Users\miche\Downloads\app"
+
+STEP 3: Initialize Git
+──────────────────────
+$ git init
+$ git add .
+$ git commit -m "Initial commit: Atelier Veil e-commerce"
+
+STEP 4: Create GitHub Repo
+───────────────────────────
+Go to: https://github.com/new
+- Name: atelier-veil
+- Description: "Luxury fragrance e-commerce demo"
+- Public: YES
+- Click "Create repository"
+
+GitHub shows you commands like:
+$ git remote add origin https://github.com/YOUR_USERNAME/atelier-veil.git
+$ git branch -M main
+$ git push -u origin main
+
+Copy & paste those 3 commands into your terminal
+
+STEP 5: Deploy to Netlify
+─────────────────────────
+Go to: https://app.netlify.com/
+1. Click "New site from Git"
+2. Click "GitHub"
+3. Find "atelier-veil"
+4. Build: npm run build
+5. Publish: dist
+6. Click "Deploy site"
+
+STEP 6: Wait & Test
+────────────────────
+- Wait 2-3 minutes for build
+- Get your live URL (something.netlify.app)
+- Test the site:
+  • Add to cart
+  • Checkout
+  • View order history
+
+✅ DONE! Your site is LIVE!
+
+================================================================================
+                        COMMANDS QUICK REFERENCE
+================================================================================
+
+Copy & paste these one by one:
+
+1. Navigate to project:
+   cd "c:\Users\miche\Downloads\app"
+
+2. Initialize git:
+   git init
+
+3. Add all files:
+   git add .
+
+4. Create initial commit:
+   git commit -m "Initial commit: Atelier Veil e-commerce"
+
+5. Connect to GitHub (replace YOUR_USERNAME):
+   git remote add origin https://github.com/YOUR_USERNAME/atelier-veil.git
+
+6. Set main branch:
+   git branch -M main
+
+7. Push to GitHub:
+   git push -u origin main
+
+After this, GitHub has your code!
+Then go to Netlify for deployment.
+
+================================================================================
+                        NETLIFY DEPLOYMENT STEPS
+================================================================================
+
+1. Go to: https://app.netlify.com/
+
+2. Click "New site from Git" (large button)
+
+3. Choose "GitHub"
+
+4. Authorize Netlify (if first time)
+
+5. Select repository: "atelier-veil"
+
+6. Configure build settings:
+   Build command: npm run build
+   Publish directory: dist
+   (These should auto-fill, verify they're correct)
+
+7. Click "Deploy site"
+
+8. Wait for build to complete (2-3 min)
+
+9. Copy your live URL:
+   https://something.netlify.app
+
+10. Test your live site! ✓
+
+================================================================================
+                    WHAT HAPPENS AUTOMATICALLY
+================================================================================
+
+After you push code to GitHub, Netlify will:
+
+1. 🔔 Detect new push
+2. 📥 Pull code from GitHub
+3. 🔨 Run build command (npm run build)
+4. 📦 Generate dist/ folder
+5. 🚀 Deploy to Netlify servers
+6. 🌍 Make live at your URL
+7. ✉️  Send you status email
+
+All happens automatically! No more work needed!
+
+Next time you update code:
+$ git add .
+$ git commit -m "Your message"
+$ git push
+
+That's it! Netlify auto-deploys!
+
+================================================================================
+                    TROUBLESHOOTING QUICK GUIDE
+================================================================================
+
+PROBLEM: "git: command not found"
+SOLUTION: Install Git from https://git-scm.com/download/win
+
+PROBLEM: "fatal: not a git repository"
+SOLUTION: Run "git init" first in your project folder
+
+PROBLEM: "Permission denied (publickey)"
+SOLUTION: Setup SSH key: https://docs.github.com/en/authentication/connecting-to-github-with-ssh
+
+PROBLEM: Netlify can't see GitHub repo
+SOLUTION: 
+  • Make GitHub repo PUBLIC
+  • Disconnect/reconnect Netlify auth
+  • Try using HTTPS instead of SSH
+
+PROBLEM: Build fails on Netlify
+SOLUTION:
+  • Check Netlify logs for error
+  • Run "npm run build" locally to test
+  • Check .env variables
+  • See DEPLOYMENT.md for details
+
+PROBLEM: "ENOENT: no such file or directory"
+SOLUTION:
+  • Make sure you're in correct folder
+  • Check path: pwd (on Mac/Linux) or cd (on Windows)
+
+Need more help?
+  See: GITHUB_NETLIFY_SETUP.md
+  Or: DEPLOYMENT.md
+
+================================================================================
+                    YOUR FINAL LIVE SITE WILL HAVE
+================================================================================
+
+✅ From GitHub:
+   • Version control
+   • Code backup
+   • Commit history
+   • Collaboration ready
+
+✅ From Netlify:
+   • Free domain (something.netlify.app)
+   • Auto HTTPS/SSL
+   • Auto-deploy on push
+   • CDN for speed
+   • Analytics dashboard
+   • Build logs
+   • Automatic backups
+
+✅ From Your App:
+   • Shopping cart
+   • Order history
+   • Professional design
+   • Mobile responsive
+   • Demo banner warning
+
+================================================================================
+                        READY? START WITH STEP 1!
+================================================================================
+
+1. Open Command Prompt (Windows + R → cmd → Enter)
+
+2. Type: cd "c:\Users\miche\Downloads\app"
+
+3. Type: git init
+
+4. Type: git add .
+
+5. Type: git commit -m "Initial commit: Atelier Veil e-commerce"
+
+6. Go to https://github.com/new and create repo
+
+7. GitHub shows 3 commands → Copy & paste them
+
+8. Go to https://app.netlify.com → New site from Git
+
+9. Wait 2-3 minutes
+
+10. Get your live URL and SHARE IT! 🎉
+
+Questions? See GITHUB_NETLIFY_SETUP.md
+
+================================================================================
+Status: Ready to Deploy
+Next: Follow the 6 steps above
+Result: Live site in 10-15 minutes
+================================================================================
